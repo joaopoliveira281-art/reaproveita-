@@ -13,6 +13,7 @@ export const routes: Routes = [
   // Etapa 1: Acesso e Recuperação
   // A rota de login será adicionada quando o componente estiver disponível.
 
+
   {
     path: 'cadastro',
     loadComponent: () =>
@@ -25,12 +26,14 @@ export const routes: Routes = [
       import('./pages/recuperar-senha/recuperar-senha')
         .then(m => m.RecuperarSenha)
   },
-  {
-    path: 'confirmar-email',
-    loadComponent: () =>
-      import('./pages/confirmar-email/confirmar-email')
-        .then(m => m.ConfirmarEmail)
-  },
+ 
+{
+  path: 'confirmar-email',
+  loadComponent: () =>
+    import('./pages/confirmar-email/confirmar-email')
+      .then(m => m.ConfirmarEmail)
+},
+
 
   // Etapa 2: Organizações, Convites e Contexto
   {

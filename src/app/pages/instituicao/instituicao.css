@@ -151,3 +151,45 @@
     }
   }
   
+.botao-voltar {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 9px 16px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #26734d;
+  text-decoration: none;
+  font-weight: 600;
+  border: 1px solid #d5e8dc;
+  transition: 0.2s;
+}
+
+.botao-voltar:hover {
+  background: #e8f5ec;
+}
+
+.cabecalho-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.botao-voltar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 20px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #26734d;
+  text-decoration: none;
+  font-weight: 600;
+  border: 1px solid #d5e8dc;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.botao-voltar:hover {
+  background: #e8f5ec;
+  transform: translateY(-2px);
+}
