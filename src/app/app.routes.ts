@@ -62,8 +62,8 @@ export const routes: Routes = [
       loadComponent: () =>
         import('./pages/organizacoes/status-organizacoes/status-organizacoes')
           .then(m => m.StatusOrganizacoes)
-    }
-  
+    },
+    
     {
       path: 'organizacoes/listar-estabelecimentos',
       loadComponent: () =>

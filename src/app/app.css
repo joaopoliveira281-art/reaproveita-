@@ -7,3 +7,23 @@
 * {
   box-sizing: border-box;
 }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px 24px;
+  background: #2f5d3a;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
