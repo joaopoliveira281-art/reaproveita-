@@ -1,1 +1,39 @@
-<p>status-organizacoes works!</p>
+<section class="status-organizacoes">
+  <h1>Status das Organizações</h1>
+
+  <div class="resumo">
+    <div class="cartao">
+      <span class="numero">{{ totalAprovadas }}</span>
+      <span class="rotulo">Aprovadas</span>
+    </div>
+    <div class="cartao">
+      <span class="numero">{{ totalPendentes }}</span>
+      <span class="rotulo">Pendentes</span>
+    </div>
+    <div class="cartao">
+      <span class="numero">{{ totalItensDoados }}</span>
+      <span class="rotulo">Itens doados</span>
+    </div>
+  </div>
+
+  <table class="tabela">
+    <thead>
+      <tr>
+        <th>Organização</th>
+        <th>Status</th>
+        <th>Itens doados</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (o of organizacoes; track o.nome) {
+        <tr>
+          <td>{{ o.nome }}</td>
+          <td>
+            <span class="selo" [class]="'selo ' + o.status.toLowerCase()">{{ o.status }}</span>
+          </td>
+          <td>{{ o.itensDoados }}</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</section>

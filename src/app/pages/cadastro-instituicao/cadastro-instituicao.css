@@ -1,0 +1,453 @@
+
+/* ==============================
+   CONFIGURAÇÕES GERAIS
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  :host {
+    display: block;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #26352b;
+    background: #f4f8f3;
+  }
+  
+  .cadastro-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* ==============================
+     CABEÇALHO
+  ============================== */
+  
+  .cabecalho {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    border-bottom: 1px solid #e5eee3;
+    box-shadow: 0 2px 10px rgba(30, 70, 40, 0.04);
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .logo-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #e1f3df;
+    color: #25813c;
+    font-size: 27px;
+  }
+  
+  .logo h1 {
+    font-size: 25px;
+    font-weight: 800;
+    color: #245d35;
+  }
+  
+  .logo h1 span {
+    color: #55a85e;
+  }
+  
+  .link-login {
+    color: #647267;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+  }
+  
+  .link-login strong {
+    color: #2f8b46;
+    margin-left: 4px;
+  }
+  
+  .link-login:hover {
+    color: #2f8b46;
+  }
+  
+  /* ==============================
+     CONTEÚDO PRINCIPAL
+  ============================== */
+  
+  .conteudo {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 45px 25px;
+    flex: 1;
+  }
+  
+  /* ==============================
+     TÍTULO DA PÁGINA
+  ============================== */
+  
+  .titulo-pagina {
+    text-align: center;
+    margin-bottom: 35px;
+  }
+  
+  .etiqueta {
+    display: inline-block;
+    padding: 8px 16px;
+    margin-bottom: 16px;
+    border-radius: 30px;
+    background: #e2f2df;
+    color: #328246;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  
+  .titulo-pagina h2 {
+    color: #245d35;
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 14px;
+  }
+  
+  .titulo-pagina p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #718075;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  
+  /* ==============================
+     CARD DO FORMULÁRIO
+  ============================== */
+  
+  .formulario-card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid #e5eee3;
+    box-shadow: 0 10px 35px rgba(40, 90, 45, 0.07);
+  }
+  
+  .formulario-titulo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 25px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #edf2eb;
+  }
+  
+  .formulario-titulo h3 {
+    font-size: 23px;
+    color: #285f38;
+    margin-bottom: 8px;
+  }
+  
+  .formulario-titulo p {
+    color: #879188;
+    font-size: 14px;
+  }
+  
+  .icone-instituicao {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: #edf7e9;
+    font-size: 27px;
+  }
+  
+  /* ==============================
+     SEÇÕES DO FORMULÁRIO
+  ============================== */
+  
+  .secao-formulario {
+    margin-bottom: 32px;
+  }
+  
+  .secao-formulario h4 {
+    color: #347b43;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    padding-left: 12px;
+    border-left: 4px solid #5db56a;
+  }
+  
+  /* ==============================
+     CAMPOS
+  ============================== */
+  
+  .campo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    margin-bottom: 20px;
+  }
+  
+  .campo label {
+    margin-bottom: 9px;
+    color: #405447;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  
+  .campo input,
+  .campo select {
+    width: 100%;
+    height: 48px;
+    padding: 0 15px;
+    border: 1px solid #dce7da;
+    border-radius: 10px;
+    outline: none;
+    background: #fbfdfb;
+    color: #35483a;
+    font-size: 14px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+  
+  .campo input::placeholder {
+    color: #aab5ab;
+  }
+  
+  .campo input:focus,
+  .campo select:focus {
+    border-color: #55a85e;
+    box-shadow: 0 0 0 3px rgba(85, 168, 94, 0.13);
+    background: #ffffff;
+  }
+  
+  .campo select {
+    cursor: pointer;
+  }
+  
+  .linha-campos {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .campo-cep {
+    max-width: 220px;
+  }
+  
+  .campo-numero {
+    max-width: 180px;
+  }
+  
+  .campo-estado {
+    max-width: 180px;
+  }
+  
+  /* ==============================
+     AVISO DE PRIVACIDADE
+  ============================== */
+  
+  .aviso {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    margin: 10px 0 30px;
+    border-radius: 12px;
+    background: #f0f8ed;
+    border: 1px solid #e0efdc;
+  }
+  
+  .aviso span {
+    font-size: 20px;
+  }
+  
+  .aviso p {
+    color: #607563;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  
+  /* ==============================
+     BOTÕES
+  ============================== */
+  
+  .acoes-formulario {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 10px;
+  }
+  
+  .botao-voltar,
+  .botao-cadastrar {
+    min-height: 48px;
+    padding: 0 25px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .botao-voltar {
+    border: 1px solid #dce7da;
+    background: #ffffff;
+    color: #607563;
+  }
+  
+  .botao-voltar:hover {
+    background: #f4f8f3;
+    border-color: #b9d6b8;
+  }
+  
+  .botao-cadastrar {
+    border: none;
+    background: #328b48;
+    color: #ffffff;
+    box-shadow: 0 5px 12px rgba(50, 139, 72, 0.18);
+  }
+  
+  .botao-cadastrar:hover:not(:disabled) {
+    background: #26743a;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(50, 139, 72, 0.25);
+  }
+  
+  .botao-cadastrar:disabled {
+    background: #a9c8ad;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+  
+  .texto-obrigatorio {
+    margin-top: 18px;
+    color: #8b978d;
+    font-size: 12px;
+  }
+  
+  /* ==============================
+     RODAPÉ
+  ============================== */
+  
+  .rodape {
+    padding: 22px 15px;
+    text-align: center;
+    background: #ffffff;
+    border-top: 1px solid #e5eee3;
+  }
+  
+  .rodape p {
+    color: #849187;
+    font-size: 13px;
+  }
+  
+  /* ==============================
+     RESPONSIVIDADE
+  ============================== */
+  
+  @media (max-width: 700px) {
+    .cabecalho {
+      padding: 18px 5%;
+    }
+  
+    .logo h1 {
+      font-size: 21px;
+    }
+  
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      font-size: 23px;
+    }
+  
+    .link-login {
+      font-size: 12px;
+    }
+  
+    .conteudo {
+      padding: 30px 15px;
+    }
+  
+    .titulo-pagina h2 {
+      font-size: 27px;
+    }
+  
+    .titulo-pagina p {
+      font-size: 14px;
+    }
+  
+    .formulario-card {
+      padding: 22px 18px;
+      border-radius: 15px;
+    }
+  
+    .formulario-titulo h3 {
+      font-size: 20px;
+    }
+  
+    .formulario-titulo p {
+      font-size: 12px;
+      line-height: 1.5;
+    }
+  
+    .icone-instituicao {
+      width: 45px;
+      height: 45px;
+      font-size: 22px;
+    }
+  
+    .linha-campos {
+      flex-direction: column;
+      gap: 0;
+    }
+  
+    .campo-cep,
+    .campo-numero,
+    .campo-estado {
+      max-width: none;
+    }
+  
+    .acoes-formulario {
+      flex-direction: column-reverse;
+      align-items: stretch;
+    }
+  
+    .botao-voltar,
+    .botao-cadastrar {
+      width: 100%;
+    }
+  }
+  
+  @media (max-width: 420px) {
+    .cabecalho {
+      flex-direction: column;
+      gap: 12px;
+    }
+  
+    .titulo-pagina h2 {
+      font-size: 24px;
+    }
+  
+    .formulario-card {
+      padding: 18px 14px;
+    }
+  }
+  

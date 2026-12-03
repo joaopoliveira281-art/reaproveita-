@@ -1,0 +1,76 @@
+.status-organizacoes {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+.status-organizacoes h1 {
+  margin-bottom: 24px;
+  color: #2e5e3e;
+}
+
+.resumo {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.cartao {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  background: #f1f7f3;
+  border-radius: 8px;
+}
+
+.numero {
+  font-size: 32px;
+  font-weight: bold;
+  color: #2e5e3e;
+}
+
+.rotulo {
+  margin-top: 4px;
+  color: #555;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabela th,
+.tabela td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.tabela th {
+  background: #2e5e3e;
+  color: #fff;
+}
+
+.selo {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.aprovada {
+  background: #d4edda;
+  color: #1e6b30;
+}
+
+.pendente {
+  background: #fff3cd;
+  color: #8a6d00;
+}
+
+.recusada {
+  background: #f8d7da;
+  color: #8a1c28;
+}

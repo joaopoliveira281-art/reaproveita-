@@ -1,9 +1,30 @@
 import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
 
 @Component({
-  imports: [],
+  imports: [FormsModule],
   selector: 'app-cadastro-estabelecimento',
   styleUrl: './cadastro-estabelecimento.css',
   templateUrl: './cadastro-estabelecimento.html',
 })
-export class CadastroEstabelecimento {}
+export class CadastroEstabelecimento {
+  estabelecimento = {
+    nome: '',
+    cnpj: '',
+    tipo: '',
+    descricao: '',
+    email: '',
+    telefone: '',
+    responsavel: '',
+    cep: '',
+    rua: '',
+    numero: '',
+    bairro: '',
+    cidade: '',
+    estado: '',
+  };
+
+  cadastrar() {
+    console.log('Estabelecimento cadastrado:', this.estabelecimento);
+  }
+}

@@ -1,1 +1,277 @@
-<p>cadastro-instituicao works!</p>
+
+<div class="cadastro-container">
+
+    <header class="cabecalho">
+      <div class="logo">
+        <span class="logo-icon">♻</span>
+        <h1>Reaproveita<span>+</span></h1>
+      </div>
+  
+      <a routerLink="/login" class="link-login">
+        Já possui cadastro? <strong>Entrar</strong>
+      </a>
+    </header>
+  
+    <main class="conteudo">
+  
+      <section class="titulo-pagina">
+        <span class="etiqueta">CADASTRO DE INSTITUIÇÃO</span>
+  
+        <h2>Faça parte dessa iniciativa!</h2>
+  
+        <p>
+          Cadastre sua instituição e ajude a transformar alimentos
+          que seriam desperdiçados em oportunidades para quem precisa.
+        </p>
+      </section>
+  
+      <section class="formulario-card">
+  
+        <div class="formulario-titulo">
+          <div>
+            <h3>Dados da instituição</h3>
+            <p>Preencha os campos abaixo para realizar seu cadastro.</p>
+          </div>
+  
+        </div>
+  
+        <form
+          #formCadastro="ngForm"
+          (ngSubmit)="cadastrar()">
+  
+          <div class="secao-formulario">
+            <h4>Informações gerais</h4>
+  
+            <div class="campo">
+              <label for="nome">Nome da instituição *</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Digite o nome da instituição"
+                [(ngModel)]="instituicao.nome"
+                required
+                minlength="3">
+            </div>
+  
+            <div class="linha-campos">
+              <div class="campo">
+                <label for="cnpj">CNPJ *</label>
+                <input
+                  type="text"
+                  id="cnpj"
+                  name="cnpj"
+                  placeholder="00.000.000/0000-00"
+                  [(ngModel)]="instituicao.cnpj"
+                  required>
+              </div>
+  
+              <div class="campo">
+                <label for="tipo">Tipo de instituição *</label>
+                <select
+                  id="tipo"
+                  name="tipo"
+                  [(ngModel)]="instituicao.tipo"
+                  required>
+  
+                  <option value="" disabled selected>
+                    Selecione uma opção
+                  </option>
+  
+                  <option value="ONG">ONG</option>
+                  <option value="Instituição de caridade">
+                    Instituição de caridade
+                  </option>
+                  <option value="Associação">Associação</option>
+                  <option value="Organização social">
+                    Organização social
+                  </option>
+                  <option value="Outra">Outra</option>
+                </select>
+              </div>
+            </div>
+          </div>
+  
+          <div class="secao-formulario">
+            <h4>Contato</h4>
+  
+            <div class="campo">
+              <label for="email">E-mail institucional *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="instituicao@email.com"
+                [(ngModel)]="instituicao.email"
+                required>
+            </div>
+  
+            <div class="linha-campos">
+              <div class="campo">
+                <label for="telefone">Telefone *</label>
+                <input
+                  type="tel"
+                  id="telefone"
+                  name="telefone"
+                  placeholder="(00) 00000-0000"
+                  [(ngModel)]="instituicao.telefone"
+                  required>
+              </div>
+  
+              <div class="campo">
+                <label for="responsavel">Nome do responsável *</label>
+                <input
+                  type="text"
+                  id="responsavel"
+                  name="responsavel"
+                  placeholder="Nome completo"
+                  [(ngModel)]="instituicao.responsavel"
+                  required>
+              </div>
+            </div>
+          </div>
+  
+          <div class="secao-formulario">
+            <h4>Endereço</h4>
+  
+            <div class="linha-campos">
+              <div class="campo campo-cep">
+                <label for="cep">CEP *</label>
+                <input
+                  type="text"
+                  id="cep"
+                  name="cep"
+                  placeholder="00000-000"
+                  [(ngModel)]="instituicao.cep"
+                  required>
+              </div>
+  
+              <div class="campo">
+                <label for="rua">Rua / Avenida *</label>
+                <input
+                  type="text"
+                  id="rua"
+                  name="rua"
+                  placeholder="Nome da rua"
+                  [(ngModel)]="instituicao.rua"
+                  required>
+              </div>
+            </div>
+  
+            <div class="linha-campos">
+              <div class="campo campo-numero">
+                <label for="numero">Número *</label>
+                <input
+                  type="text"
+                  id="numero"
+                  name="numero"
+                  placeholder="Número"
+                  [(ngModel)]="instituicao.numero"
+                  required>
+              </div>
+  
+              <div class="campo">
+                <label for="bairro">Bairro *</label>
+                <input
+                  type="text"
+                  id="bairro"
+                  name="bairro"
+                  placeholder="Nome do bairro"
+                  [(ngModel)]="instituicao.bairro"
+                  required>
+              </div>
+            </div>
+  
+            <div class="linha-campos">
+              <div class="campo">
+                <label for="cidade">Cidade *</label>
+                <input
+                  type="text"
+                  id="cidade"
+                  name="cidade"
+                  placeholder="Nome da cidade"
+                  [(ngModel)]="instituicao.cidade"
+                  required>
+              </div>
+  
+              <div class="campo campo-estado">
+                <label for="estado">Estado *</label>
+                <select
+                  id="estado"
+                  name="estado"
+                  [(ngModel)]="instituicao.estado"
+                  required>
+  
+                  <option value="" disabled selected>
+                    UF
+                  </option>
+  
+                  <option value="AC">AC</option>
+                  <option value="AL">AL</option>
+                  <option value="AP">AP</option>
+                  <option value="AM">AM</option>
+                  <option value="BA">BA</option>
+                  <option value="CE">CE</option>
+                  <option value="DF">DF</option>
+                  <option value="ES">ES</option>
+                  <option value="GO">GO</option>
+                  <option value="MA">MA</option>
+                  <option value="MT">MT</option>
+                  <option value="MS">MS</option>
+                  <option value="MG">MG</option>
+                  <option value="PA">PA</option>
+                  <option value="PB">PB</option>
+                  <option value="PR">PR</option>
+                  <option value="PE">PE</option>
+                  <option value="PI">PI</option>
+                  <option value="RJ">RJ</option>
+                  <option value="RN">RN</option>
+                  <option value="RS">RS</option>
+                  <option value="RO">RO</option>
+                  <option value="RR">RR</option>
+                  <option value="SC">SC</option>
+                  <option value="SP">SP</option>
+                  <option value="SE">SE</option>
+                  <option value="TO">TO</option>
+                </select>
+              </div>
+            </div>
+          </div>
+  
+          <div class="aviso">
+            <span>🔒</span>
+            <p>
+              Seus dados serão utilizados para o cadastro e
+              gerenciamento da instituição no Reaproveita+.
+            </p>
+          </div>
+  
+          <div class="acoes-formulario">
+            <a routerLink="/" class="botao-voltar">
+              Voltar
+            </a>
+  
+            <button
+              type="submit"
+              class="botao-cadastrar"
+              [disabled]="formCadastro.invalid">
+  
+              Cadastrar instituição
+            </button>
+          </div>
+  
+          <p class="texto-obrigatorio">
+            * Campos obrigatórios
+          </p>
+  
+        </form>
+      </section>
+  
+    </main>
+  
+    <footer class="rodape">
+      <p>Reaproveita+ | Juntos contra o desperdício de alimentos</p>
+    </footer>
+  
+  </div>
+  
