@@ -64,4 +64,17 @@ export const routes: Routes = [
           .then(m => m.StatusOrganizacoes)
     }
   
+    {
+      path: 'organizacoes/listar-estabelecimentos',
+      loadComponent: () =>
+        import('./pages/organizacoes/listar-estabelecimentos/listar-estabelecimentos')
+          .then(m => m.ListarEstabelecimentos)
+    },
+
+    {
+      path: 'organizacoes/cadastro-estabelecimento',
+      loadComponent: () =>
+        import('./pages/organizacoes/cadastro-estabelecimento/cadastro-estabelecimento')
+          .then(m => m.CadastroEstabelecimento)
+    },
   ];

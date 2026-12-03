@@ -1,0 +1,139 @@
+
+<div class="pagina-estabelecimentos">
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+  
+      <div class="logo">
+        <h1>Reaproveita<span>+</span></h1>
+        <p>Conectando alimentos e pessoas</p>
+      </div>
+  
+      <a routerLink="/login" class="link-sair">Sair</a>
+  
+    </header>
+  
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="conteudo">
+  
+      <section class="titulo-pagina">
+  
+        <span class="etiqueta">GESTÃO</span>
+  
+        <h2>Estabelecimentos cadastrados</h2>
+  
+        <p>
+          Consulte e gerencie os estabelecimentos parceiros
+          do Reaproveita+.
+        </p>
+  
+      </section>
+  
+      <!-- PAINEL -->
+      <section class="painel">
+  
+        <div class="painel-topo">
+  
+          <div>
+            <h3>Lista de estabelecimentos</h3>
+            <p>Estabelecimentos registrados no sistema.</p>
+          </div>
+  
+          <a
+            routerLink="/organizacoes/cadastro-estabelecimento"
+            class="botao-novo">
+            + Novo estabelecimento
+          </a>
+  
+        </div>
+  
+        <!-- PESQUISA -->
+        <div class="pesquisa">
+  
+          <input
+            type="text"
+            [(ngModel)]="pesquisa"
+            placeholder="Pesquisar pelo nome do estabelecimento..."
+          />
+  
+        </div>
+  
+        <!-- TABELA -->
+        <div class="tabela-container">
+  
+          <table>
+  
+            <thead>
+              <tr>
+                <th>Estabelecimento</th>
+                <th>CNPJ</th>
+                <th>Responsável</th>
+                <th>Cidade</th>
+                <th>E-mail</th>
+                <th>Ações</th>
+              </tr>
+            </thead>
+  
+            <tbody>
+  
+              <tr *ngFor="let estabelecimento of estabelecimentosFiltrados">
+  
+                <td>{{ estabelecimento.nome }}</td>
+  
+                <td>{{ estabelecimento.cnpj }}</td>
+  
+                <td>{{ estabelecimento.responsavel }}</td>
+  
+                <td>
+                  {{ estabelecimento.cidade }} -
+                  {{ estabelecimento.estado }}
+                </td>
+  
+                <td>{{ estabelecimento.email }}</td>
+  
+                <td>
+                  <button
+                    class="botao-excluir"
+                    (click)="excluirEstabelecimento(estabelecimento)">
+                    Excluir
+                  </button>
+                </td>
+  
+              </tr>
+  
+            </tbody>
+  
+          </table>
+  
+        </div>
+  
+        <!-- MENSAGEM QUANDO NÃO EXISTIR CADASTRO -->
+        <div
+          class="mensagem-vazia"
+          *ngIf="estabelecimentosFiltrados.length === 0">
+  
+          <h3>Nenhum estabelecimento encontrado</h3>
+  
+          <p>
+            Cadastre um estabelecimento ou tente outra pesquisa.
+          </p>
+  
+        </div>
+  
+        <!-- TOTAL -->
+        <div class="total">
+          Total de estabelecimentos:
+          {{ estabelecimentos.length }}
+        </div>
+  
+      </section>
+  
+    </main>
+  
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+      <p>© 2026 Reaproveita+ - Todos os direitos reservados.</p>
+    </footer>
+  
+  </div>
+  

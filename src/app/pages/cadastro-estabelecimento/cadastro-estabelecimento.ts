@@ -22,6 +22,7 @@ export class CadastroEstabelecimento {
     bairro: '',
     cidade: '',
     estado: '',
+    complemento: '',
   };
 
   cadastrar() {
