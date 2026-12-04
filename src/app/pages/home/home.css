@@ -657,3 +657,15 @@
     text-align: center;
   }
 }
+/* FUNDO DA PÁGINA (temporário) */
+
+.pagina {
+  background-image: url('/fundo.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.banner {
+  background: transparent;
+}
