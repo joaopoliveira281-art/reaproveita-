@@ -48,33 +48,67 @@ export const routes: Routes = [
         .then(m => m.Instituicao)
   },
 
-    // Administração
-    {
-      path: 'admin',
-      loadComponent: () =>
-        import('./pages/admin/admin')
-          .then(m => m.Admin)
-    },
-  
-    // Status das organizações
-    {
-      path: 'status-organizacoes',
-      loadComponent: () =>
-        import('./pages/organizacoes/status-organizacoes/status-organizacoes')
-          .then(m => m.StatusOrganizacoes)
-    },
-    
-    {
-      path: 'organizacoes/listar-estabelecimentos',
-      loadComponent: () =>
-        import('./pages/organizacoes/listar-estabelecimentos/listar-estabelecimentos')
-          .then(m => m.ListarEstabelecimentos)
-    },
+  // Administração
+  {
+    path: 'admin',
+    loadComponent: () =>
+      import('./pages/admin/admin')
+        .then(m => m.Admin)
+  },
 
-    {
-      path: 'organizacoes/cadastro-estabelecimento',
-      loadComponent: () =>
-        import('./pages/organizacoes/cadastro-estabelecimento/cadastro-estabelecimento')
-          .then(m => m.CadastroEstabelecimento)
-    },
-  ];
+  // Status das organizações
+  {
+    path: 'status-organizacoes',
+    loadComponent: () =>
+      import('./pages/organizacoes/status-organizacoes/status-organizacoes')
+        .then(m => m.StatusOrganizacoes)
+  },
+
+  {
+    path: 'organizacoes/listar-estabelecimentos',
+    loadComponent: () =>
+      import('./pages/organizacoes/listar-estabelecimentos/listar-estabelecimentos')
+        .then(m => m.ListarEstabelecimentos)
+  },
+
+  {
+    path: 'organizacoes/cadastro-estabelecimento',
+    loadComponent: () =>
+      import('./pages/organizacoes/cadastro-estabelecimento/cadastro-estabelecimento')
+        .then(m => m.CadastroEstabelecimento)
+  },
+
+  // ===== Módulo Operacional (Integrante 2) =====
+
+  // Categorias
+  {
+    path: 'operacional/categorias',
+    loadComponent: () =>
+      import('./pages/operacional/categorias/categorias')
+        .then(m => m.Categorias)
+  },
+
+  // Alimentos
+  {
+    path: 'operacional/alimentos',
+    loadComponent: () =>
+      import('./pages/operacional/alimentos/alimentos')
+        .then(m => m.Alimentos)
+  },
+
+  // Produção
+  {
+    path: 'operacional/producao',
+    loadComponent: () =>
+      import('./pages/operacional/producao/producao')
+        .then(m => m.Producao)
+  },
+
+  // Vendas
+  {
+    path: 'operacional/vendas',
+    loadComponent: () =>
+      import('./pages/operacional/vendas/vendas')
+        .then(m => m.Vendas)
+  },
+];

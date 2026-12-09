@@ -1,0 +1,586 @@
+
+/* =================================
+   CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f7faf7;
+    color: #294b35;
+  }
+  
+  .pagina-sobre {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+  
+  /* =================================
+     CABEÇALHO
+  ================================= */
+  
+  .cabecalho {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 8%;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    position: relative;
+    z-index: 10;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .logo > span {
+    font-size: 32px;
+  }
+  
+  .logo h1 {
+    color: #27864c;
+    font-size: 27px;
+    font-weight: 800;
+  }
+  
+  .logo h1 span,
+  .rodape-logo h2 span {
+    color: #91c94e;
+  }
+  
+  .menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+  }
+  
+  .menu a {
+    text-decoration: none;
+    color: #53665a;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+  }
+  
+  .menu a:hover,
+  .menu a.ativo {
+    color: #27864c;
+  }
+  
+  .menu a.ativo {
+    border-bottom: 2px solid #27864c;
+    padding-bottom: 6px;
+  }
+  
+  .botao-cadastro {
+    background: #27864c;
+    color: white;
+    text-decoration: none;
+    padding: 12px 23px;
+    border-radius: 9px;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .botao-cadastro:hover {
+    background: #176b39;
+    transform: translateY(-2px);
+  }
+  
+  /* =================================
+     ELEMENTOS GERAIS
+  ================================= */
+  
+  .etiqueta {
+    display: inline-block;
+    background: #e4f3e6;
+    color: #27864c;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+  }
+  
+  .botao-principal {
+    display: inline-block;
+    background: #27864c;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .botao-principal:hover {
+    background: #176b39;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(39, 134, 76, 0.2);
+  }
+  
+  /* =================================
+     BANNER PRINCIPAL
+  ================================= */
+  
+  .banner-sobre {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 80px 10%;
+    background: linear-gradient(120deg, #edf8ee, #f8fcf7);
+  }
+  
+  .banner-conteudo {
+    flex: 1;
+    max-width: 550px;
+  }
+  
+  .banner-conteudo h2 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #245b38;
+    margin-bottom: 22px;
+  }
+  
+  .banner-conteudo h2 span {
+    color: #65a83e;
+  }
+  
+  .banner-conteudo p {
+    color: #718078;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+  }
+  
+  .banner-imagem {
+    flex: 1;
+    max-width: 500px;
+  }
+  
+  .banner-imagem img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(30, 90, 45, 0.13);
+  }
+  
+  /* =================================
+     SOBRE O PROJETO
+  ================================= */
+  
+  .sobre-projeto {
+    display: flex;
+    align-items: center;
+    gap: 75px;
+    padding: 100px 10%;
+    background: #ffffff;
+  }
+  
+  .sobre-imagem {
+    flex: 1;
+  }
+  
+  .sobre-imagem img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 22px;
+  }
+  
+  .sobre-texto {
+    flex: 1;
+  }
+  
+  .sobre-texto h2 {
+    font-size: 36px;
+    color: #245b38;
+    margin-bottom: 22px;
+  }
+  
+  .sobre-texto p {
+    color: #718078;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+  }
+  
+  /* =================================
+     MISSÃO, VISÃO E VALORES
+  ================================= */
+  
+  .valores {
+    padding: 90px 10%;
+    background: #f4f9f4;
+  }
+  
+  .titulo-secao {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  
+  .titulo-secao h2 {
+    font-size: 36px;
+    color: #245b38;
+    margin-bottom: 12px;
+  }
+  
+  .titulo-secao p {
+    color: #718078;
+    font-size: 15px;
+  }
+  
+  .cards-valores {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+  
+  .card-valor {
+    background: #ffffff;
+    padding: 35px 28px;
+    border-radius: 18px;
+    text-align: center;
+    border: 1px solid #e7efe7;
+    transition: 0.3s;
+  }
+  
+  .card-valor:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(39, 134, 76, 0.10);
+    border-color: #9acb9e;
+  }
+  
+  .valor-icone {
+    width: 75px;
+    height: 75px;
+    background: #e7f5e9;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    margin: 0 auto 20px;
+  }
+  
+  .card-valor h3 {
+    color: #27864c;
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+  
+  .card-valor p {
+    color: #718078;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+  
+  /* =================================
+     COMO FUNCIONA
+  ================================= */
+  
+  .como-funciona {
+    padding: 100px 10%;
+    background: #ffffff;
+  }
+  
+  .passos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+  }
+  
+  .passo {
+    background: #f7faf7;
+    padding: 30px 20px;
+    border-radius: 16px;
+    text-align: center;
+    position: relative;
+    border: 1px solid #e8f0e8;
+    transition: 0.3s;
+  }
+  
+  .passo:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(39, 134, 76, 0.09);
+  }
+  
+  .passo-numero {
+    position: absolute;
+    top: 15px;
+    left: 18px;
+    color: #9bc99d;
+    font-size: 14px;
+    font-weight: 800;
+  }
+  
+  .passo-icone {
+    font-size: 42px;
+    margin: 20px 0;
+  }
+  
+  .passo h3 {
+    color: #27864c;
+    font-size: 19px;
+    margin-bottom: 12px;
+  }
+  
+  .passo p {
+    color: #718078;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+  
+  /* =================================
+     CHAMADA FINAL
+  ================================= */
+  
+  .chamada-final {
+    margin: 70px 10%;
+    padding: 55px 65px;
+    background: linear-gradient(120deg, #237b43, #4a9b55);
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    color: #ffffff;
+  }
+  
+  .chamada-final .etiqueta {
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+  }
+  
+  .chamada-final h2 {
+    max-width: 600px;
+    font-size: 32px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+  }
+  
+  .chamada-final p {
+    color: #e3f4e5;
+    font-size: 15px;
+    margin-bottom: 25px;
+    line-height: 1.7;
+  }
+  
+  .chamada-final .botao-principal {
+    background: #ffffff;
+    color: #27864c;
+  }
+  
+  .chamada-final .botao-principal:hover {
+    background: #eaf5eb;
+  }
+  
+  .chamada-icone {
+    font-size: 110px;
+    opacity: 0.9;
+  }
+  
+  /* =================================
+     RODAPÉ
+  ================================= */
+  
+  .rodape {
+    background: #193f29;
+    color: #ffffff;
+    padding: 55px 10% 25px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+  }
+  
+  .rodape-logo h2 {
+    font-size: 27px;
+    margin-bottom: 12px;
+  }
+  
+  .rodape-logo p {
+    color: #c6d9c9;
+    font-size: 14px;
+  }
+  
+  .rodape-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .rodape-links h3 {
+    margin-bottom: 5px;
+  }
+  
+  .rodape-links a {
+    text-decoration: none;
+    color: #c6d9c9;
+    font-size: 14px;
+    transition: 0.3s;
+  }
+  
+  .rodape-links a:hover {
+    color: #91c94e;
+  }
+  
+  .rodape-final {
+    grid-column: 1 / -1;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding-top: 22px;
+    color: #b7cbb9;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+  
+  /* =================================
+     RESPONSIVIDADE
+  ================================= */
+  
+  @media (max-width: 900px) {
+  
+    .banner-sobre,
+    .sobre-projeto {
+      padding: 65px 6%;
+      gap: 35px;
+    }
+  
+    .banner-conteudo h2 {
+      font-size: 36px;
+    }
+  
+    .sobre-texto h2 {
+      font-size: 30px;
+    }
+  
+    .passos {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  
+    .chamada-final {
+      margin: 50px 6%;
+      padding: 40px;
+    }
+  
+  }
+  
+  @media (max-width: 650px) {
+  
+    .cabecalho {
+      padding: 18px 5%;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+  
+    .logo h1 {
+      font-size: 23px;
+    }
+  
+    .menu {
+      order: 3;
+      width: 100%;
+      justify-content: center;
+      gap: 25px;
+    }
+  
+    .menu a {
+      font-size: 13px;
+    }
+  
+    .botao-cadastro {
+      padding: 10px 15px;
+      font-size: 13px;
+    }
+  
+    .banner-sobre,
+    .sobre-projeto {
+      flex-direction: column;
+      padding: 55px 6%;
+    }
+  
+    .banner-conteudo h2 {
+      font-size: 34px;
+    }
+  
+    .banner-conteudo p {
+      font-size: 14px;
+    }
+  
+    .banner-imagem img,
+    .sobre-imagem img {
+      height: 260px;
+    }
+  
+    .sobre-projeto {
+      gap: 30px;
+    }
+  
+    .sobre-texto h2 {
+      font-size: 28px;
+    }
+  
+    .valores,
+    .como-funciona {
+      padding: 65px 6%;
+    }
+  
+    .titulo-secao h2 {
+      font-size: 29px;
+    }
+  
+    .cards-valores {
+      grid-template-columns: 1fr;
+    }
+  
+    .passos {
+      grid-template-columns: 1fr;
+    }
+  
+    .chamada-final {
+      margin: 35px 5%;
+      padding: 30px 22px;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .chamada-final h2 {
+      font-size: 26px;
+    }
+  
+    .chamada-icone {
+      font-size: 70px;
+      align-self: center;
+    }
+  
+    .rodape {
+      grid-template-columns: 1fr;
+      padding: 40px 7% 25px;
+    }
+  
+    .rodape-final {
+      grid-column: auto;
+    }
+  
+  }
+  

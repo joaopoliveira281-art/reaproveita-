@@ -1,9 +1,12 @@
 import { Component } from '@angular/core';
 
 @Component({
-  imports: [],
   selector: 'app-selecionar-estabelecimento',
-  styleUrl: './selecionar-estabelecimento.css',
+  standalone: true,
+  imports: [],
   templateUrl: './selecionar-estabelecimento.html',
+  styleUrl: './selecionar-estabelecimento.css'
 })
-export class SelecionarEstabelecimento {}
+export class SelecionarEstabelecimentoComponent {
+
+}

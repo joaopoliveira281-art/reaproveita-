@@ -1,9 +1,13 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [],
   selector: 'app-selecionar-contexto',
-  styleUrl: './selecionar-contexto.css',
+  standalone: true,
+  imports: [RouterLink],
   templateUrl: './selecionar-contexto.html',
+  styleUrl: './selecionar-contexto.css'
 })
-export class SelecionarContexto {}
+export class SelecionarContextoComponent {
+
+}
