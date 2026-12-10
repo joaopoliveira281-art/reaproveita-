@@ -1,0 +1,75 @@
+.pagina {
+    max-width: 800px;
+    margin: 24px auto;
+    padding: 0 16px;
+  }
+  
+  .formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  
+  .formulario label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-weight: 600;
+  }
+  
+  .formulario input,
+  .formulario select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  .botoes {
+    display: flex;
+    gap: 8px;
+  }
+  
+  button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #2e7d32;
+    color: #fff;
+    cursor: pointer;
+  }
+  
+  button.secundario {
+    background: #757575;
+  }
+  
+  button.perigo {
+    background: #c62828;
+    margin-left: 6px;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  th,
+  td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+  }
+  
+  .erro {
+    color: #c62828;
+  }
+  
+  .formulario label.marcar {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  button.secundario {
+    margin-left: 6px;
+  }

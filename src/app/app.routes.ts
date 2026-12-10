@@ -37,7 +37,7 @@ export const routes: Routes = [
     path: 'selecionar-contexto',
     loadComponent: () =>
       import('./pages/organizacoes/selecionar-contexto/selecionar-contexto')
-        .then(m => m.SelecionarContexto)
+        .then(m => m.SelecionarContextoComponent)
   },
 
   // Instituição
@@ -110,5 +110,29 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./pages/operacional/vendas/vendas')
         .then(m => m.Vendas)
+  },
+
+  // Sobras
+  {
+    path: 'operacional/sobras',
+    loadComponent: () =>
+      import('./pages/operacional/sobras/sobras')
+        .then(m => m.Sobras)
+  },
+
+  // Descartes
+  {
+    path: 'operacional/descartes',
+    loadComponent: () =>
+      import('./pages/operacional/descartes/descartes')
+        .then(m => m.Descartes)
+  },
+
+  // Funcionários
+  {
+    path: 'operacional/funcionarios',
+    loadComponent: () =>
+      import('./pages/operacional/funcionarios/funcionarios')
+        .then(m => m.Funcionarios)
   },
 ];
