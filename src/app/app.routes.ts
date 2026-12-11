@@ -80,6 +80,22 @@ export const routes: Routes = [
 
   // ===== Módulo Operacional (Integrante 2) =====
 
+  // Painel do funcionário (tela inicial do funcionário)
+  {
+    path: 'operacional',
+    loadComponent: () =>
+      import('./pages/operacional/painel-funcionario/painel-funcionario')
+        .then(m => m.PainelFuncionario)
+  },
+
+  // Painel do gestor (tela inicial do gestor)
+  {
+    path: 'operacional/gestor',
+    loadComponent: () =>
+      import('./pages/operacional/painel-gestor/painel-gestor')
+        .then(m => m.PainelGestor)
+  },
+
   // Categorias
   {
     path: 'operacional/categorias',
@@ -134,5 +150,21 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./pages/operacional/funcionarios/funcionarios')
         .then(m => m.Funcionarios)
+  },
+
+  // Convites
+  {
+    path: 'operacional/convites',
+    loadComponent: () =>
+      import('./pages/operacional/convites/convites')
+        .then(m => m.Convites)
+  },
+
+  // Configurações do estabelecimento
+  {
+    path: 'operacional/configuracoes',
+    loadComponent: () =>
+      import('./pages/operacional/configuracoes/configuracoes')
+        .then(m => m.Configuracoes)
   },
 ];

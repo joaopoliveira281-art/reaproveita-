@@ -89,7 +89,7 @@ export class AuthService {
 
     // Redireciona conforme o perfil do vínculo escolhido
     if (vinculo.perfil === 'GESTOR') {
-      this.router.navigate(['/gestao/usuarios']);
+      this.router.navigate(['/operacional/gestor']);
     } else if (vinculo.perfil === 'FUNCIONARIO') {
       this.router.navigate(['/operacional']); // Módulo do Integrante 2
     } else if (vinculo.perfil === 'REPRESENTANTE') {

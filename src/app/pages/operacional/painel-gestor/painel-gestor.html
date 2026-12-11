@@ -1,0 +1,66 @@
+<section class="pagina">
+    <h1>Painel do gestor</h1>
+  
+    @if (auth.usuarioAtual(); as usuario) {
+      <p class="saudacao">
+        Olá, <strong>{{ usuario.nome }}</strong>
+        @if (auth.contextoAtivo(); as contexto) {
+          — {{ contexto.nomeOrganizacao }}
+        }
+      </p>
+    }
+  
+    <h2>Resumo de hoje</h2>
+  
+    @if (carregando()) {
+      <p>Carregando...</p>
+    }
+  
+    @if (erro()) {
+      <p class="erro">{{ erro() }}</p>
+    }
+  
+    <div class="cartoes">
+      <div class="cartao">
+        <span class="numero">{{ totalProducao() }}</span>
+        <span class="titulo">Produções registradas</span>
+      </div>
+  
+      <div class="cartao">
+        <span class="numero">{{ totalVendas() }}</span>
+        <span class="titulo">Vendas registradas</span>
+      </div>
+  
+      <div class="cartao">
+        <span class="numero">R$ {{ valorVendido().toFixed(2) }}</span>
+        <span class="titulo">Valor vendido</span>
+      </div>
+  
+      <div class="cartao">
+        <span class="numero">{{ totalSobras() }}</span>
+        <span class="titulo">Sobras registradas</span>
+      </div>
+  
+      <div class="cartao">
+        <span class="numero">{{ totalDescartes() }}</span>
+        <span class="titulo">Descartes registrados</span>
+      </div>
+    </div>
+  
+    <h2>Registros do dia a dia</h2>
+    <div class="atalhos">
+      <a routerLink="/operacional/producao">Produção</a>
+      <a routerLink="/operacional/vendas">Vendas</a>
+      <a routerLink="/operacional/sobras">Sobras</a>
+      <a routerLink="/operacional/descartes">Descartes</a>
+    </div>
+  
+    <h2>Cadastros e gestão</h2>
+    <div class="atalhos">
+      <a routerLink="/operacional/alimentos">Alimentos</a>
+      <a routerLink="/operacional/categorias">Categorias</a>
+      <a routerLink="/operacional/funcionarios">Funcionários</a>
+      <a routerLink="/operacional/convites">Convites</a>
+      <a routerLink="/operacional/configuracoes">Configurações</a>
+    </div>
+  </section>
